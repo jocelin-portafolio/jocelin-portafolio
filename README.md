@@ -2,7 +2,7 @@
 
 **Desarrollo web full stack e ingeniería de agentes de IA.** Construyo aplicaciones con foco en el área de la salud y la inclusión: plataformas para organizaciones que trabajan con neurodiversidad y discapacidad, y agentes con LLMs diseñados para ser seguros, medibles y observables.
 
-🌐 **Portafolio:** [jocelin-portafolio.github.io](https://jocelin-portafolio.github.io)
+🌐 **Portafolio:** [jocelin-arredondo.pages.dev](https://jocelin-arredondo.pages.dev)
 
 ### 🛠️ Stack
 
@@ -30,7 +30,7 @@ Startup que estoy construyendo como fundadora: una plataforma de IA que transfor
 - **NINTAI 2.0 (LATAM):** acceso conversacional por WhatsApp, constructor de micro-servicios con cobros locales y alianzas B2B2C con programas públicos.
 - **MVP:** perfil inteligente, motor IA con RAG, generador de rutas y constructor de servicios.
 
-`Next.js` `TypeScript` `Python` `LangChain` `Langfuse` `n8n` · [Ver propuesta completa](https://jocelin-portafolio.github.io/#nintai)
+`Next.js` `TypeScript` `Python` `LangChain` `Langfuse` `n8n` · [Repositorio del sitio](https://github.com/jocelin-portafolio/nintai-web)
 
 **Primer módulo construido → [nintai-capacidades](https://github.com/jocelin-portafolio/nintai-capacidades)** · chatbot con Claude que genera el mapa de capacidades (streaming, validación Pydantic, fallbacks, tests y evals) · [Demo](https://jocelin-portafolio.github.io/nintai-capacidades/?reproducir=1)
 
